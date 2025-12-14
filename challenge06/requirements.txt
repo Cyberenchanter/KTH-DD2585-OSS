@@ -1,0 +1,2 @@
+requests>=2.32.3
+eth-utils>=5.1.0

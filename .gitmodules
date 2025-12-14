@@ -1,0 +1,3 @@
+[submodule "week7-insurance_protocol"]
+	path = week7-insurance_protocol
+	url = https://github.com/Cyberenchanter/insurance_protocol.git
